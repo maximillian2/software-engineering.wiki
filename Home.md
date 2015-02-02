@@ -5,4 +5,4 @@
 
 **Laba2**
 [**Code**](https://github.com/maximillian2/software-engineering/tree/master/Laba2)
-[**Wiki**](#)
+[**Wiki**](https://github.com/maximillian2/software-engineering/wiki/Laba2)
